@@ -18,4 +18,5 @@ The html file for the Swagger component will display the Rest API instructions f
 7.	Open a second instance of Visual studio 2022
 8.	Open the solution file for the Console app (ESG_ConsoleApp.sln)
 9.	Run the app
+
 Notes: The first time the customers will be added, subsequent attempts will not allow duplicate records.

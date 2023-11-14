@@ -14,7 +14,7 @@ The database connection string is stored within the application configuration fi
 5.	Update-Database
 6.	Run the Program
 
-The html file for the Swagger component will display the Rest API instructions for the site.
+The html file created by the Swagger component will display the Rest API instructions for the site.
 
 7.	Open a second instance of Visual studio 2022
 8.	Open the solution file for the Console app (ESG_ConsoleApp.sln)

@@ -13,6 +13,7 @@ The database connection string is stored within the application configuration fi
 4.	Add-Migration “Initial-Migration”
 5.	Update-Database
 6.	Run the Program
+
 The html file for the Swagger component will display the Rest API instructions for the site.
 
 7.	Open a second instance of Visual studio 2022
